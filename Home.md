@@ -25,6 +25,7 @@
 ## Hardware
 
 * [AX-18A Smart Robotic Arm Kit](http://www.crustcrawler.com/products/AX-18F%20Smart%20Robotic%20Arm/)
+ * [Construction guide](http://crustcrawler.com/smart.pdf)
 * [AX-18A Smart Actuator Technical Manual](http://support.robotis.com/en/product/dynamixel/ax_series/ax-18f.htm)
 
 ## Software
