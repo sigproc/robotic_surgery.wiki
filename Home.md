@@ -33,3 +33,10 @@
 * [ROS - The Robot Operating System](http://www.ros.org)
 * [MoveIt!](http://moveit.ros.org)
 * [OpenCV](http://docs.opencv.org/)
+
+### Driving USB2dynamixel
+
+Some Googling around suggests that the stock Linux FTDI serial IO drivers should work with the USB2dynamixel however there are a couple of useful links:
+
+* [The "official" Linux support](http://support.robotis.com/en/software/dynamixel_sdk/usb2dynamixel/usb2dxl_linux.htm) - This has all the hallmarks of a hardware vendor trying to do kernel programming and so it should *not* be used verbatim. However it may provide a useful reference for bug fixing.
+* http://robosavvy.com/forum/viewtopic.php?t=3981 - Suggests changing the FTDI latency value from the default (16) to 2. This is backed up by the "official" information although that suggests re-compiling the kernel(!) rather than tweaking a sysfs knob.
