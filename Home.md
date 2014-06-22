@@ -42,4 +42,4 @@ Some Googling around suggests that the stock Linux FTDI serial IO drivers should
   
   > Most kernels included in the Linux released in recent years contain the FT232RL driver for the FTDI used by the USB2Dynamixel.
 Also, the default latency timer value is set as 1ms, so FTDI driver adjustments or installations for most will not be necessary.
-* http://robosavvy.com/forum/viewtopic.php?t=3981 - Suggests changing the FTDI latency value from the default (16) to 2. This is backed up by the "official" information although that suggests re-compiling the kernel(!) rather than tweaking a sysfs knob.
+* http://robosavvy.com/forum/viewtopic.php?t=3981 - Suggests changing the FTDI latency value from the default (16) to 2. This is backed up by the "official" information although that suggests re-compiling the kernel(!) rather than tweaking a sysfs knob. It is likely for our application that we won't need this but it is worth keeping around.
