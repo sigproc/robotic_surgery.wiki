@@ -53,3 +53,4 @@ Also, the default latency timer value is set as 1ms, so FTDI driver adjustments 
 ### Useful packages
 
 * [smart_arm_controller](http://wiki.ros.org/smart_arm_controller) - An existing controller for our arm.
+* [URDF tutorial](http://wiki.ros.org/urdf/Tutorials) - URDF allows us to simulate our arm.
