@@ -1,7 +1,4 @@
-
-## Getting Started
-
-### Install Ubuntu
+# Install Ubuntu
 
 We use Ubuntu 14.04 (code name "trusty") at CUED as a host OS. Download the [Ubuntu install image](http://www.ubuntu.com/download/desktop/thank-you?country=GB&version=14.04&architecture=amd64). Follow [the instructions](http://www.ubuntu.com/download/desktop/) on the Ubuntu website to create a bootable USB stick from the image:
 
@@ -9,7 +6,7 @@ We use Ubuntu 14.04 (code name "trusty") at CUED as a host OS. Download the [Ubu
 * [Windows instructions](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows)
 * [Mac instructions](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-mac-osx)
 
-### Install Docker
+# Install Docker
 
 Before we can do anything else, we must [install Docker](https://docs.docker.com/installation/ubuntulinux/). We want to make use of the latest version of Docker and so we will install it from the upstream Docker repo:
 
@@ -34,7 +31,7 @@ Check that you can run docker commands without any errors. For example, try down
 $ docker pull ubuntu
 ```
 
-### Clone this repo
+# Clone this repo
 
 Make a project directory, change to it and run:
 
@@ -45,7 +42,7 @@ $ cd robotic_surgery
 
 Look at the [GitHub help](https://help.github.com/) if you're having trouble cloning the repo.
 
-### Make an image
+# Make an image
 
 Try to build an image:
 
@@ -60,7 +57,7 @@ $ make shell  # Log into a command line. Type 'exit' to quit.
 $ make gui    # Launch a GUI session into the container.
 ```
 
-### Compile the software
+# Compile the software
 
 You can compile the software inside the currently running image:
 
