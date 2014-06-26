@@ -34,7 +34,7 @@ A typical workflow might look like this:
 4. Test your change.
 5. Decide on a modification.
 6. If running a GUI session, close it.
-7. If you've not managed to get the change to work, go to step 1.
+7. If you've not managed to get the change to work, go to step 2.
 8. ``git commit``, go to step 1 if it isn't going home time.
 9. ``git checkout master`` and ``git merge my-development-branch``
 10. ``git push``
