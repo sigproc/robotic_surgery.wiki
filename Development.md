@@ -12,7 +12,10 @@ We want to make sure that this project is useful for future students and somewha
 
 # Common gotchas
 
-Doing any of these things will result in a "biscuit fine". The perpetrator will have to buy a pack of biscuits for
+Doing any of these things will result in a "biscuit fine". The perpetrator will have to buy a pack of biscuits for everyone else.
+
+* Having your email address in git commits be different from your GitHub email address. Fix this with ``git config --global user.email "foobar@example.com"``.
+* Developing in ``master``. The first thing you do of a day should start with ``git checkout -b``.
 
 # Development workflow
 
@@ -20,13 +23,18 @@ All development is done within this repo. The ``src/ros`` directory contains ROS
 
 **CHANGES YOU MAKE TO THE CONTAINER WILL BE LOST WHENEVER YOU REBUILD THE IMAGE. EXPERIMENT WITHIN THE CONTAINER BUT YOU SHOULD NOT USUALLY BE EDITING FILES WITHIN THE CONTAINER.**
 
+This behaviour is by design. It may seem frustrating initially but it keeps you honest.
+
 A typical workflow might look like this:
 
+0. Create a new development branch with ``git checkout -b my-development-branch``. Use a better name than that though. Choose something which expresses your current goal. If you can't sum up your current coal in two or three words, you need to split your problem into smaller goals.
 1. Make a change to some file under ``src/ros``.
 2. Run ``make`` to build the container image and compile your code. **NOTE:** if you already have a container running, the build system will not delete it automatically; you'll need to do that manually by following the instructions presented.
 3. Either start a roslaunch file via [make launch](Makefile#launch) or start a GUI session via [make gui](Makefile#gui).
 4. Test your change.
 5. Decide on a modification.
 6. If running a GUI session, close it.
-7. If you need to make another change, go to step 1.
-8. ``git commit`` and ``git push``.
+7. If you've not managed to get the change to work, go to step 1.
+8. ``git commit``, go to step 1 if it isn't going home time.
+9. ``git checkout master`` and ``git merge my-development-branch``
+10. ``git push``
