@@ -5,3 +5,7 @@ The "Dockerfile" and "Makefile" in this repo, therefore, contains all of the inf
 # Useful pages
 
 * [Getting started](Getting started) - a description of how to get up and running with development.
+
+# The "zen" of development
+
+We want to make sure that this project is useful for future students and somewhat robust against individual machines dying. To this end we are forced to be honest by doing all development within a (temporary) container. You can view this as forcing you to re-install your machine after each change. This makes sure that we 
