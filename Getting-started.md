@@ -1,3 +1,5 @@
+This is a brief guide on how to start development on this project. Refer to the [Developers' guide](Development) after following these steps.
+
 # Install Ubuntu
 
 We use Ubuntu 14.04 (code name "trusty") at CUED as a host OS. Download the [Ubuntu install image](http://www.ubuntu.com/download/desktop/thank-you?country=GB&version=14.04&architecture=amd64). Follow [the instructions](http://www.ubuntu.com/download/desktop/) on the Ubuntu website to create a bootable USB stick from the image:
@@ -65,3 +67,7 @@ You can compile the software inside the currently running image:
 $ make        # Compile all the things
 $ make test   # Test all the things
 ```
+
+# Go forth and develop
+
+Now you can move on to reading the [Developers' guide](Development)
