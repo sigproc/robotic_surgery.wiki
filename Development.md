@@ -8,4 +8,25 @@ The "Dockerfile" and "Makefile" in this repo, therefore, contains all of the inf
 
 # The "zen" of development
 
-We want to make sure that this project is useful for future students and somewhat robust against individual machines dying. To this end we are forced to be honest by doing all development within a (temporary) container. You can view this as forcing you to re-install your machine after each change. This makes sure that we 
+We want to make sure that this project is useful for future students and somewhat robust against individual machines dying. To this end we are forced to be honest by doing all development within a (temporary) container. You can view this as forcing you to re-install your machine after each change. This makes sure that we keep the process to re-create the system as automated as possible.
+
+# Common gotchas
+
+Doing any of these things will result in a "biscuit fine". The perpetrator will have to buy a pack of biscuits for
+
+# Development workflow
+
+All development is done within this repo. The ``src/ros`` directory contains ROS packages which together implement our system. Whenever you do a ``make gui`` or ``make shell``, the contents of this directory are copied to a temporary container with ROS installed.
+
+**CHANGES YOU MAKE TO THE CONTAINER WILL BE LOST WHENEVER YOU REBUILD THE IMAGE. EXPERIMENT WITHIN THE CONTAINER BUT YOU SHOULD NOT USUALLY BE EDITING FILES WITHIN THE CONTAINER.**
+
+A typical workflow might look like this:
+
+1. Make a change to some file under ``src/ros``.
+2. Run ``make`` to build the container image and compile your code. **NOTE:** if you already have a container running, the build system will not delete it automatically; you'll need to do that manually by following the instructions presented.
+3. Either start a roslaunch file via [make launch](Makefile#launch) or start a GUI session via [make gui](Makefile#gui).
+4. Test your change.
+5. Decide on a modification.
+6. If running a GUI session, close it.
+7. If you need to make another change, go to step 1.
+8. ``git commit`` and ``git push``.
