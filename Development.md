@@ -5,6 +5,7 @@ The "Dockerfile" and "Makefile" in this repo, therefore, contains all of the inf
 # Useful pages
 
 * [Getting started](Getting started) - a description of how to get up and running with development.
+* [Recipes](Recipes) - quick recipes for reference.
 
 # The "zen" of development
 
