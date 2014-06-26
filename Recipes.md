@@ -12,5 +12,4 @@ Be default the GUI session is run inside a window. You can make the session full
 ```console
 $ make gui XEPHYR_OPTS="-fullscreen"
 ```
-
-This 
+This also works with [gui_launch](Makefile#gui_launch). Use "Ctrl-Shift" to grab the keyboard inside the session so that, for example, Alt-Tab works as you'd expect.
