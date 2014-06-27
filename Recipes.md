@@ -7,9 +7,9 @@ Starts a GUI session and suto uses roslaunch to load rviz with the robot arm mod
 
 # Full-screen GUI session
 
-Be default the GUI session is run inside a window. You can make the session fullscreen by adding an option to [Xephyr](https://en.wikipedia.org/wiki/Xephyr):
+Be default the GUI session is run inside a window. You can make the session fullscreen by adding an option to vncviewer:
 
 ```console
-$ make gui XEPHYR_OPTS="-fullscreen"
+$ make gui VNC_VIEWER_OPTS="-fullscreen" GUI_SCREEN="1440x900"
 ```
-This also works with [gui_launch](Makefile#gui_launch). Use "Ctrl-Shift" to grab the keyboard inside the session so that, for example, Alt-Tab works as you'd expect.
+This also works with [gui_launch](Makefile#gui_launch). Make sure to set the resolution to the right value. Press F8 to open a menu to quit VNC viewer.
