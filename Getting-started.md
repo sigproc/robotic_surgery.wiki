@@ -41,10 +41,11 @@ There is [a bug](https://github.com/dotcloud/docker/issues/1809#issuecomment-240
 $ sudo sed -i -e 's/^dns=dnsmasq/#&/' /etc/NetworkManager/NetworkManager.conf
 ```
 
-Now, restart networking.
+Now, restart networking and then Docker itself.
 
 ```console
 $ sudo restart network-manager
+$ sudo restart docker
 ```
 
 # Clone this repo
