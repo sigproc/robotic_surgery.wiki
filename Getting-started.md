@@ -76,7 +76,7 @@ $ make gui    # Launch a GUI session into the container.
 
 The ``make gui`` command should launch a GUI session inside the container. It should look like this:
 
-**FIXME: ADD SCREENSHOT**
+[[img/make-gui-screenshot.png]]
 
 # Compile the software
 
