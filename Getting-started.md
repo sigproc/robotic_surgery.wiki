@@ -74,6 +74,10 @@ $ make shell  # Log into a command line. Type 'exit' to quit.
 $ make gui    # Launch a GUI session into the container.
 ```
 
+The ``make gui`` command should launch a GUI session inside the container. It should look like this:
+
+**FIXME: ADD SCREENSHOT**
+
 # Compile the software
 
 You can compile the software inside the currently running image:
