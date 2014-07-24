@@ -72,6 +72,11 @@ Try to build an image:
 ```console
 $ make image
 ```
+You may need to change the permission for the SSH key for the following commands:
+
+```console
+$ chmod 400 config/ros_user_ssh_key
+```
 
 If that works, try logging into the image:
 
@@ -83,12 +88,6 @@ $ make gui    # Launch a GUI session into the container.
 The ``make gui`` command should launch a GUI session inside the container. It should look like this:
 
 [[img/make-gui-screenshot.png]]
-
-[Jasper] P/S: For 'make shell', you might need to change the permission by 
-
-```console
-$ chmod 400 config/ros_user_ssh_key
-```
 
 # Compile the software
 
