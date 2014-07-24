@@ -78,6 +78,12 @@ The ``make gui`` command should launch a GUI session inside the container. It sh
 
 [[img/make-gui-screenshot.png]]
 
+[Jasper] P/S: For 'make shell', you might need to reduce the permission for the ssh key by 
+
+```console
+$ chmod 400 config/ros_user_ssh_key
+```
+
 # Compile the software
 
 You can compile the software inside the currently running image:
