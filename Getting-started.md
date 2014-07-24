@@ -33,6 +33,12 @@ Check that you can run docker commands without any errors. For example, try down
 $ docker pull ubuntu
 ```
 
+# Install other software
+Need VNCviewer for GUI
+```console
+$ sudo apt-get install xtightvncviewer #Install vncviewer for 'make gui'
+```
+
 # Fix networking
 
 There is [a bug](https://github.com/dotcloud/docker/issues/1809#issuecomment-24080655) in Ubuntu 14.04 when it comes to DNS resolution. The solution, copied from a comment on the bug, is to edit the `/etc/NetworkManager/NetworkManager.conf` and comment out a line. The following command will do it for you:
