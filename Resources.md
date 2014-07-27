@@ -24,6 +24,7 @@
  * Video workshops (long) - these are an ideal practical session to follow
   * [Hands on introduction to Python for the beginning programmer](http://pyvideo.org/video/2559/hands-on-intro-to-python-for-beginning-programmer).
   * [IPython in depth: high productivity interactive and parallel python](http://pyvideo.org/video/2577/ipython-in-depth-high-productivity-interactive-a-1) - IPython is an invaluable research tool
+(You can get the tutorial repository from https://github.com/ipython/ipython-in-depth)
   * [How to formulate a (science) problem and analyze it using Python code](http://pyvideo.org/video/2563/how-to-formulate-a-science-problem-and-analyze)
 
 ## Hardware
