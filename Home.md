@@ -9,4 +9,4 @@ If you're just starting out then you probably want to check out these pages:
 
 These pages have some notes which may be of interest.
 
-* [Starting out with the dynamixel actuators]
+* [Starting out with the dynamixel actuators](Dynamixel actuators)
