@@ -4,3 +4,9 @@ If you're just starting out then you probably want to check out these pages:
 
 * [Resources and requirements for the project](Resources)
 * [A "getting started" guide](Getting started)
+
+# Notes
+
+These pages have some notes which may be of interest.
+
+* [Starting out with the dynamixel actuators]
