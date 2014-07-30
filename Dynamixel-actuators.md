@@ -50,10 +50,10 @@ $ make launch PKG=dynamixel_playground LAUNCH=daisy_chain_example.launch
 
 # Reliability problems
 
-I found that running the actuators at the full 1000000 (i.e. 1Mbps) baud rate was unreliable. I configures the actuators to run at 250000 (i.e. 250Kbps): 
+I found that running the actuators at the full 1000000 (i.e. 1Mbps) baud rate was unreliable. I configures the actuators to run at 200000 (i.e. 200Kbps): 
 
 ```console
-ros@c682aa024418:~$ rosrun dynamixel_driver set_servo_config.py -r 7 1 2 3 4 5 6 7
+ros@c682aa024418:~$ rosrun dynamixel_driver set_servo_config.py -r 9 1 2 3 4 5 6 7
 ```
 
 The "7" here comes from the [technical manual](http://support.robotis.com/en/product/dynamixel/ax_series/ax-18f.htm).
