@@ -36,4 +36,14 @@ Verifying new id...  done
 
 # Sending commands to the actuator
 
-Following [the tutorial](http://wiki.ros.org/dynamixel_controllers/Tutorials/CreatingJointPositionController), I created the ``dynamixel_playground`` package in [a personal branch](https://github.com/rjw57/robotic_surgery/tree/dynamixel-playground).
+Following [the tutorial](http://wiki.ros.org/dynamixel_controllers/Tutorials/CreatingJointPositionController), I created the ``dynamixel_playground`` package in [a personal branch](https://github.com/rjw57/robotic_surgery/tree/dynamixel-playground). I daisy-chained the actuators together as in the picture below:
+
+**FIXME: Image**
+
+**Important:** There can be a lot of cross-talk on the bus if the wires are bunched up like this. Make sure you separate the actuators out if you're replicating this.
+
+ROS uses "joint controllers" to manage actuators. In essence these are topics to which one publishes a joint angle in radians (with 0 being the central position) and topics which publish the current joint state. I created an example launch file to reset the actuators and nudge them in turn to the left and then right. **DO NOT RUN THIS COMMAND WHEN THE ARM IS BUILT.**
+
+```console
+$ make launch PKG=dynamixel_playground LAUNCH=daisy_chain_example.launch
+```
