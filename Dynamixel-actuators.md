@@ -58,6 +58,8 @@ ros@c682aa024418:~$ rosrun dynamixel_driver set_servo_config.py -r 9 1 2 3 4 5 6
 
 The "7" here comes from the [technical manual](http://support.robotis.com/en/product/dynamixel/ax_series/ax-18f.htm).
 
+**EDIT** This was completely wrong. In fact the ground for the USB and the ground for the PSU were different.
+
 # Pair-wise controller
 
 The ``pair_chain_example.launch`` file is an example of launching a pair-aware controller which slaves one motor to another. This is important for our arm.
