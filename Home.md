@@ -4,6 +4,7 @@ If you're just starting out then you probably want to check out these pages:
 
 * [Resources and requirements for the project](Resources)
 * [A "getting started" guide](Getting started)
+* [Controlling the arm](Smart arm controller)
 
 # Notes
 
