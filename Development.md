@@ -36,7 +36,7 @@ A typical workflow might look like this:
 5. Decide on a modification.
 6. If running a GUI session, close it.
 7. If you've not managed to get the change to work, go to step 2.
-8. ``git commit``, go to step 2 if it isn't going home time and if you haven't achieved the goal.
+8. ``git commit``, Ctrl+O enter Ctrl+X, go to step 2 if it isn't going home time and if you haven't achieved the goal.
 9. ``git checkout master`` ``git pull ``(to make sure local master is up-to-date) and ``git merge my-development-branch``
 10. ``git push``
 11. Go to step 1 unless it is going home time.
