@@ -60,8 +60,10 @@ Also, the default latency timer value is set as 1ms, so FTDI driver adjustments 
 ## Camera & image stuff
 *Images can be captured from the webcam by entering following commands:
 > sudo apt-get install streamer
+
 > streamer -f jpeg -o image.jpeg
-> Camera must be supported by V4L/UVC (most cameras are)
+
+Camera must be supported by V4L/UVC (most cameras are)
 
 *Obtain pixel values by converting the file to .txt
 > sudo apt-get install imagemagick
