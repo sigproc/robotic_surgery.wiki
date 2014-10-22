@@ -58,15 +58,18 @@ Also, the default latency timer value is set as 1ms, so FTDI driver adjustments 
 * [Unit testing guide](http://wiki.ros.org/UnitTesting) - All of our main ROS packages should have some unit testing.
 
 ## Camera & image stuff
-*Images can be captured from the webcam by entering following commands:
+* Images can be captured from the webcam by entering following commands:
+
 > sudo apt-get install streamer
 
 > streamer -f jpeg -o image.jpeg
 
 Camera must be supported by V4L/UVC (most cameras are)
 
-*Obtain pixel values by converting the file to .txt
+* Obtain pixel values by converting the file to .txt
+
 > sudo apt-get install imagemagick
+
 > convert image.jpeg to image.txt
 
 
