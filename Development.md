@@ -40,3 +40,9 @@ A typical workflow might look like this:
 9. ``git checkout master`` ``git pull ``(to make sure local master is up-to-date) and ``git merge my-development-branch``
 10. ``git push``
 11. Go to step 1 unless it is going home time.
+
+
+# Copying a folder from GUI
+1. ``make sftp`` to log onto gui on your original terminal
+2. cd toward the desired directory
+3. ``get -r XXname_of_folderXX`` -r means recursive, i.e. take all the files within the folder. Make sure you're at the right directory on your original terminal because the files will be pasted there.
