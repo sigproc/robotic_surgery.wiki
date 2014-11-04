@@ -38,8 +38,8 @@ A typical workflow might look like this:
 7. If you've not managed to get the change to work, go to step 2.
 8. ``git commit``, Ctrl+O enter Ctrl+X, go to step 2 if it isn't going home time and if you haven't achieved the goal.
 9. ``git push -u __github_Name___ __branch_name___`` and write comment again on github
-###9. ``git checkout master`` ``git pull ``(to make sure local master is up-to-date) and ``git merge my-development-branch``
-###10. ``git push``
+(Obsolete)9. ``git checkout master`` ``git pull ``(to make sure local master is up-to-date) and ``git merge my-development-branch``
+(Obsolete)10. ``git push``
 11. Go to step 1 unless it is going home time.
 
 
