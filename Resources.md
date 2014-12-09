@@ -58,12 +58,13 @@ Also, the default latency timer value is set as 1ms, so FTDI driver adjustments 
 * [Unit testing guide](http://wiki.ros.org/UnitTesting) - All of our main ROS packages should have some unit testing.
 
 ## Camera & image stuff
-* Disable the built in camera on a laptop:
- * use _lsusb_ to find out the address for the camera you want to disable
+* [Duong]: Disable the built in camera on a laptop:
+ * use _lsusb_ to find out the address for the camera you want to disable. Also note down the id of the camera you want to disable
  * use _lsusb -t_ to get the port mapping
  * go to /sys/bus/usb/devices then use ls to check the format in which you display the address
+ * to check if you have got the right address, use _cat /sys/bus/usb/devices/1-1.5/id{Vendor,Product}_ where 1-1.5 is what you suspect the address to the camera is. It will display the id of the device. Check if this id match with the id of the camera
  * run _echo "0" > /sys/bus/usb/devices/1-1.5/bConfigurationValue_ (replace 1-1.5 with the right port for the camera). You might have to do this from root by typing into the terminal _sudo su_ beforehand
-* Check the name of the camera: go to /dev then use _ls_ to list out the files. File "video*" where * is a number is the device name for cameras.
+* [Duong]: Check the name of the camera: go to /dev then use _ls_ to list out the files. File "video*" is the device name for cameras.
 * [Jasper]: Remember to disable the integrated webcam first, use 'sudo chmod 666 /dev/video0' and then make delete all my work
 
 ### Useful packages
