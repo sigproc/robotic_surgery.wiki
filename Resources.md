@@ -60,7 +60,8 @@ Also, the default latency timer value is set as 1ms, so FTDI driver adjustments 
 ## Camera & image stuff
 * Disable the built in camera on a laptop:
  * use lsusb to find out the address for the camera you want to disable
- * run echo "0" > /sys/bus/usb/devices/1-1.5/bConfigurationValue (replace 1-1.5 with the right port for the camera). You might have to do this from root (sudo su)
+ * use "cd .." twice to go to /$, then cd dev then ls
+ * run "echo "0" > /sys/bus/usb/devices/1-1.5/bConfigurationValue" (replace 1-1.5 with the right port for the camera). You might have to do this from root (sudo su)
 
 
 
