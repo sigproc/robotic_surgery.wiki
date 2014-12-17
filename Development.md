@@ -47,3 +47,7 @@ A typical workflow might look like this:
 1. ``make sftp`` to log onto gui on your original terminal
 2. cd toward the desired directory
 3. ``get -r XXname_of_folderXX`` -r means recursive, i.e. take all the files within the folder. Make sure you're at the right directory on your original terminal because the files will be pasted there.
+
+
+# Making sure that docker cache is updated 
+This is to make sure that the docker image is updated and upgraded to the latest version. It is usually done every few months, and is especially important if there is a need to install new packages.``make DOCKER_BUILD_OPTS=--no-cache`` 
